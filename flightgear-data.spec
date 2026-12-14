@@ -3,13 +3,13 @@
 %define _binary_payload w1.zstdio
 
 Name:		flightgear-data
-Version:	2020.3.19
+Version:	2024.1.8
 Release:	1
 Summary:	The data for FlightGear Flight Simulator
 License:	GPLv2
 Group:		Games/Other
 URL:		https://www.flightgear.org/
-Source0:	https://sourceforge.net/projects/flightgear/files/release-2020.3/FlightGear-%{version}-data.txz
+Source0:	https://download.flightgear.org/release-2024.1/FlightGear-%{version}-data.txz
 BuildArch:	noarch
 
 Conflicts:	flightgear < 0.9.10-4
@@ -24,7 +24,7 @@ upon by anyone interested in contributing.
 This package contains the base data files.
 
 %prep
-%setup -q -n fgdata
+%setup -q -n fgdata_2024_1
 
 %build
 # Nothing
